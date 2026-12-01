@@ -22,3 +22,7 @@ The command reg_by_color prints all registration numbers of cars of a particular
 The command spot_by_color is similar to the previous one, but it prints the parking space numbers of all the cars of a particular color.
 
 The command spot_by_reg returns you the number of the spot where a car is located based on its registration number, for example, spot_by_reg KA-01. This command will also return an error message if your car was not found: No cars with registration number KA-01 were found. For convenience, let's suppose that all car registration numbers are unique.
+
+## License
+
+Apache License 2.0, see [LICENSE](LICENSE).
